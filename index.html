@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrimeTiers | Official 1.21 Rankings</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0b0b0b;
+            --card-bg: #161616;
+            --accent: #3d5afe;
+            --text-main: #ffffff;
+            --text-dim: #a0a0a0;
+            --t1: #ff4d4d; --t2: #ff9f1a; --t3: #fff200;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .header { text-align: center; margin-bottom: 50px; }
+        .header h1 {
+            font-size: 3.5rem;
+            font-weight: 900;
+            margin: 0;
+            background: linear-gradient(to bottom, #fff, #444);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+        }
+        table { width: 100%; max-width: 800px; border-collapse: separate; border-spacing: 0 10px; }
+        th { text-align: left; padding: 10px 20px; color: var(--text-dim); font-size: 0.8rem; text-transform: uppercase; }
+        tr { background-color: var(--card-bg); transition: 0.2s; }
+        tr:hover { background-color: #1f1f1f; transform: translateY(-2px); }
+        td { padding: 15px 20px; }
+        td:first-child { border-radius: 8px 0 0 8px; font-weight: bold; }
+        td:last-child { border-radius: 0 8px 8px 0; }
+        .rank {
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-weight: 900;
+            font-size: 0.85rem;
+            border: 1px solid;
+        }
+        .ht3 { color: var(--t3); background: rgba(255, 242, 0, 0.1); border-color: var(--t3); }
+        .ht2 { color: var(--t2); background: rgba(255, 159, 26, 0.1); border-color: var(--t2); }
+        .ht1 { color: var(--t1); background: rgba(255, 77, 77, 0.1); border-color: var(--t1); }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>PrimeTiers</h1>
+        <p style="color: #666;">Official 1.21+ PvP Tierlist</p>
+    </div>
+    <table>
+        <thead>
+            <tr>
+                <th width="40">#</th>
+                <th>Player</th>
+                <th>Rank</th>
+                <th style="text-align:right">Region</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td style="font-weight: bold;">KevVortex</td>
+                <td><span class="rank ht3">HT3</span></td>
+                <td style="text-align:right; color: #555;">EU</td>
+            </tr>
+            </tbody>
+    </table>
+</body>
+</html>
